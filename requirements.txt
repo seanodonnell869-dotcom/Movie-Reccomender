@@ -1,0 +1,7 @@
+pymongo
+pandas
+numpy
+matplotlib
+sklearn.feature_extraction.text
+sklearn.metrics.pairwise
+streamlit
